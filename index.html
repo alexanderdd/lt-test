@@ -31,6 +31,9 @@
             canvas.height = window.innerHeight; // Set canvas height to window height
         }
 
+        // Size the canvas immediately so circles are created across the full screen
+        resizeCanvas();
+
         // Circle object
         class Circle {
             constructor(x, y, radius, color) {
